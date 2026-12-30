@@ -1,0 +1,6 @@
+{
+  "name": "Vox",
+  "description": "Conversational voice assistant that opens apps and sends SMS messages with your confirmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

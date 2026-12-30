@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Vox</string>
+    <string name="voice_hint">Ask Vox or tap the mic…</string>
+    <string name="sample_mode_notice">Sample mode — live Gemini AI requires Firebase setup.</string>
+    <string name="sample_mode_short">Sample Mode</string>
+    <string name="cd_mic_start">Start voice input</string>
+    <string name="cd_mic_stop">Stop voice input</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_toggle_tts_on">Voice reply on. Tap to mute.</string>
+    <string name="cd_toggle_tts_off">Voice reply muted. Tap to unmute.</string>
+    <string name="cd_open_tools">Open tools and permissions</string>
+    <string name="cd_replay_speech">Speak this reply aloud</string>
+    <string name="cd_clear_chat">Start a new conversation</string>
+    <string name="cd_vox_emblem">Vox voice assistant emblem</string>
+    <string name="cd_close_sheet">Close</string>
+    <string name="confirm_send_title">Confirm SMS</string>
+    <string name="confirm_send_button">Confirm &amp; Send</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="open_in_messages_button">Open in Messages</string>
+    <string name="sms_sent_label">SMS Sent</string>
+    <string name="sms_cancelled_label">SMS Cancelled</string>
+    <string name="sms_denied_label">Permission Denied</string>
+    <string name="sms_awaiting_label">Awaiting your confirmation</string>
+    <string name="greeting_title">Hey, I\'m Vox.</string>
+    <string name="greeting_subtitle">Ask me to open any app on your phone or draft a text. I\'ll always check with you before sending an SMS.</string>
+    <string name="tools_sheet_title">Tools &amp; Permissions</string>
+</resources>
